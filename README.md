@@ -10,7 +10,7 @@ A decentralized, self-organizing disaster rescue drone swarm simulation framewor
 
 | Proposed Method: Adaptive \(M_{\text{eff}}\) | Baseline: Fixed Mass (M = 1.0) |
 | :---: | :---: |
-| ![Adaptive Swarm Demo](figures/adaptive_swarm.gif) | ![Baseline Swarm Demo](figures/baseline_swarm.gif) |
+| ![Adaptive Swarm Demo](figures/adaptive_swarm.mp4) | ![Baseline Swarm Demo](figures/baseline_swarm.mp4) |
 | **Emergent Y-Shaped Relay Bridge:** High-mass anchors (large circles) lock along the corridor while low-battery ferries (blue borders) cycle back to base. | **Frequent Link Dropouts:** Uniform inertia causes drones to drift away from bottlenecks, repeatedly severing the multi-hop rescue chain. |
 
 ---
@@ -122,10 +122,10 @@ python multi_beacon_sim.py --mode baseline --save-gif figures/baseline_swarm.gif
 ├── requirements.txt          # Python dependencies
 ├── .gitignore                # Git ignore rules
 ├── multi_beacon_sim.py       # Multi-beacon simulation, quantitative benchmark & GIF export
-└── figures/                  # Generated benchmark plots and GIF animations
+└── figures/                  # Generated benchmark plots and mp4 animations
     ├── drone_comparison.png
-    ├── adaptive_swarm.gif
-    └── baseline_swarm.gif
+    ├── adaptive_swarm.mp4
+    └── baseline_swarm.mp4
 ```
 
 ---
