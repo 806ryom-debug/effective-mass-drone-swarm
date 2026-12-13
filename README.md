@@ -8,10 +8,15 @@ A decentralized, self-organizing disaster rescue drone swarm simulation framewor
 
 ## 🎬 Swarm Behavior Demo
 
-| Proposed Method: Adaptive \(M_{\text{eff}}\) | Baseline: Fixed Mass (M = 1.0) |
+
+
+| Proposed Method: Adaptive <i>M</i><sub>eff</sub> | Baseline: Fixed Mass (M = 1.0) |
 | :---: | :---: |
-| ![Adaptive Swarm Demo](figures/adaptive_swarm.mp4) | ![Baseline Swarm Demo](figures/baseline_swarm.mp4) |
+| https://github.com/user-attachments/assets/298f6341-6d29-4f2b-8d85-54ed3ba203c5 | https://github.com/user-attachments/assets/0702497a-6b69-4fd6-acc0-d2026577c577 |
 | **Emergent Y-Shaped Relay Bridge:** High-mass anchors (large circles) lock along the corridor while low-battery ferries (blue borders) cycle back to base. | **Frequent Link Dropouts:** Uniform inertia causes drones to drift away from bottlenecks, repeatedly severing the multi-hop rescue chain. |
+
+
+
 
 ---
 
