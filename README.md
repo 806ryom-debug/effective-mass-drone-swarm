@@ -126,7 +126,7 @@ python multi_beacon_sim.py --mode baseline --save-gif figures/baseline_swarm.gif
 ├── README_JA.md              # Japanese documentation
 ├── requirements.txt          # Python dependencies
 ├── .gitignore                # Git ignore rules
-├── multi_beacon_sim.py       # Multi-beacon simulation, quantitative benchmark & GIF export
+├── drone_swarm_compare.py    # Multi-beacon simulation, quantitative benchmark & GIF export
 └── figures/                  # Generated benchmark plots and mp4 animations
     ├── drone_comparison.png
     ├── adaptive_swarm.mp4
